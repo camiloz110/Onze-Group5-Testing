@@ -1,0 +1,28 @@
+# SWENG 881 – Group 5 Software Testing
+
+## Project Overview
+
+This repository contains the testing contributions for Onze, an open-source soccer simulation application developed using Python, Tkinter, and SQLite.
+
+## Team Members
+
+- Camilo Zapata – Statistics and Standings
+- Isaac Reyes – Calendar, Last Result, and Exploratory Testing
+- Wilson Quilli – General Application and Match Simulation
+
+## Testing Techniques
+
+- Input Domain Modeling
+- Each Choice Coverage (ECC)
+- Base Choice Coverage (BCC)
+- Graph-Based Testing
+- Exploratory Testing
+- Requirements Traceability
+
+## Testing Evidence
+
+This directory is intended to contain test cases, screenshots, database inspection results, testing scripts, and execution logs supporting the Group 5 Final Testing Report.
+
+## Original Project
+
+https://github.com/Anelido70/Onze
