@@ -37,3 +37,11 @@ execution and GitHub Actions execution.
 ## Original Project
 
 https://github.com/Anelido70/Onze
+
+## Repository Contents
+
+- evidence/ - Manual testing and CI/CD screenshots.
+- database_checks.md - Database inspection queries and findings.
+- test_cases.md - Statistics and Standings test cases.
+- ../tests/ - Automated pytest test suite.
+- ../.github/workflows/ - GitHub Actions workflow configuration.
