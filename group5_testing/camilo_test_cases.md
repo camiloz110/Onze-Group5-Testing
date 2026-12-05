@@ -44,6 +44,14 @@ Function: SeasonManager.get_standings()
 | SD-09 | Equal points | Correct tie-breaking order | As expected | PASS |
 | SD-10 | Reset database | Standings return to zero | Old standings remain | FAIL |
 
+## Report References
+
+- Section 5.3.3 - Statistics Testing
+- Section 5.3.4 - Standings Testing
+- Section 7.2 - Defect Log
+- Section 9.3 - Statistics Testing Evidence
+- Section 9.4 - Standings Testing Evidence
+
 ## Summary
 
 | Feature | Executed | Passed | Failed | Pass Rate |
@@ -55,3 +63,4 @@ Function: SeasonManager.get_standings()
 Supporting screenshots are available in the evidence
 folder. These results are transcribed from the
 final testing report.
+
