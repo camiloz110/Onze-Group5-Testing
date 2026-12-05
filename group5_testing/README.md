@@ -23,6 +23,17 @@ This repository contains the testing contributions for Onze, an open-source socc
 
 This directory is intended to contain test cases, screenshots, database inspection results, testing scripts, and execution logs supporting the Group 5 Final Testing Report.
 
+## CI/CD Integration
+
+The project uses GitHub Actions and pytest to
+automatically execute 15 automated tests covering
+all six functional groups.
+
+The workflow runs on pushes and pull requests.
+
+All 15 automated tests passed during local
+execution and GitHub Actions execution.
+
 ## Original Project
 
 https://github.com/Anelido70/Onze
