@@ -25,14 +25,19 @@ This directory is intended to contain test cases, screenshots, database inspecti
 
 ## CI/CD Integration
 
-The project uses GitHub Actions and pytest to
-automatically execute 15 automated tests covering
-all six functional groups.
+The project uses GitHub Actions and pytest to run the
+automated suite in `../tests/` on every push and pull request:
 
-The workflow runs on pushes and pull requests.
+- `test_onze.py`: 15 smoke tests covering all six functional
+  groups (15/15 passed locally and on GitHub Actions).
+- `test_match_simulation.py`: Simulating a Match (ECC) and
+  Graph G1 paths (28 passed, 2 expected failures for DEF-04).
+- `test_calendar.py`: Calendar Base Choice Coverage
+  (11 passed, 5 expected failures for DEF-02, DEF-03, DEF-07).
 
-All 15 automated tests passed during local
-execution and GitHub Actions execution.
+Run everything with `python -m pytest tests -v -rx` from the
+repository root. See `../tests/README.md` and Section 4 of
+`wilson_test_cases.md` for details.
 
 ## Original Project
 
@@ -42,6 +47,7 @@ https://github.com/Anelido70/Onze
 
 - evidence/ - Manual testing and CI/CD screenshots.
 - database_checks.md - Database inspection queries and findings.
-- test_cases.md - Statistics and Standings test cases.
+- camilo_test_cases.md - Statistics and Standings test cases.
+- wilson_test_cases.md - General Application, Match Simulation and G1 test cases, plus the automated SM / CT results.
 - ../tests/ - Automated pytest test suite.
 - ../.github/workflows/ - GitHub Actions workflow configuration.
